@@ -1,0 +1,1 @@
+C:\Escuela\Virtual\Unity\Salones\Auditorio\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\build\intermediates\cxx\RelWithDebInfo\663l6429\obj\arm64-v8a
