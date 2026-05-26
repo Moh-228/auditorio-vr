@@ -1,4 +1,3 @@
-# Unity generated files
 [Ll]ibrary/
 [Tt]emp/
 [Oo]bj/
@@ -6,22 +5,31 @@
 [Bb]uilds/
 [Ll]ogs/
 [Uu]ser[Ss]ettings/
+MemoryCaptures/
 
-# Unity asset server
-*.unitypackage
-*.app
-
-# Visual Studio cache directory
+.vscode/
 .vs/
-
-# Rider
 .idea/
 
-# OS generated
-.DS_Store
-.DS_Store?
-._*
-.Spotlight-V100
-.Trashes
-ehthumbs.db
-Thumbs.db
+ExportedObj/
+*.csproj
+*.sln
+*.slnx
+*.user
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+[Aa]ssets/AssetStoreTools*
+
+# Unity Burst / debug
+*_BurstDebugInformation_DoNotShip/
+*_BackUpThisFolder_ButDontShipItWithYourGame/
+
+# APKs y builds
+*.apk
+*.aab
