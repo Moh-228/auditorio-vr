@@ -24,7 +24,6 @@ ExportedObj/
 *.opendb
 *.VC.db
 
-[Aa]ssets/AssetStoreTools*
 
 # Unity Burst / debug
 *_BurstDebugInformation_DoNotShip/
